@@ -6,7 +6,7 @@ export default function SignIn({ t, error, checking, notAdmin }) {
       <div className="wrap narrow">
         <div className="hero">
           <h1 className="brand">
-            رِفق<span className="brand-dot">.</span>
+            براعم<span className="brand-dot">.</span>
           </h1>
           <p className="lead">{t('app.subtitle')}</p>
         </div>
