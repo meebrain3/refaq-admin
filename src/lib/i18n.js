@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react'
 
 const DICT = {
   ar: {
-    'app.title': 'لوحة إدارة رِفق',
+    'app.title': 'لوحة إدارة براعم',
     'app.subtitle': 'محتوى التطبيق العام: المراحل والفئات والبطاقات والوسائط.',
     'nav.content': 'المحتوى',
     'nav.accounts': 'الحسابات',
@@ -66,7 +66,7 @@ const DICT = {
     'accounts.count': 'حساب'
   },
   en: {
-    'app.title': 'Refaq admin',
+    'app.title': 'Baraem admin',
     'app.subtitle': 'Public app content: stages, categories, cards and media.',
     'nav.content': 'Content',
     'nav.accounts': 'Accounts',
