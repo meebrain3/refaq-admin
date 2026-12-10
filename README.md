@@ -1,8 +1,8 @@
-# رِفق — لوحة الإدارة / Refaq admin
+# براعم — لوحة الإدارة / Baraem admin
 
-لوحة إدارة محتوى تطبيق رِفق: المراحل والفئات ونصوص البطاقات والوسائط، وكمان عدّادات الحسابات المسجلة.
+لوحة إدارة محتوى تطبيق براعم: المراحل والفئات ونصوص البطاقات والوسائط، وكمان عدّادات الحسابات المسجلة.
 
-Admin panel for the Refaq app: stages, categories, card text, media, and counts for the accounts that signed up.
+Admin panel for the Baraem app: stages, categories, card text, media, and counts for the accounts that signed up.
 
 - Live: https://refaq-admin.pages.dev
 - API: https://refaq-api.meebrain3.workers.dev (نفس الـ Worker بتاع التطبيق)
