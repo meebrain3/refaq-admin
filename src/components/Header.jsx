@@ -9,7 +9,7 @@ export default function Header({ t, lang, setLang }) {
     <header className="topbar">
       <div className="wrap topbar-inner">
         <Link to="/" className="brand brand--small">
-          رِفق<span className="brand-dot">.</span>
+          براعم<span className="brand-dot">.</span>
         </Link>
         <nav className="nav">
           <Link className={pathname === '/' ? 'nav-link nav-link--on' : 'nav-link'} to="/">
